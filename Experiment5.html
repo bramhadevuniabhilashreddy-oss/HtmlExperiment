@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Enrollment Management</title>
+    <link rel="stylesheet" href="Experiment5.css">
+</head>
+
+<body>
+
+    <h1>Online Course Enrollment Management System</h1>
+
+    <label>Select Department:</label>
+
+    <select id="department" onchange="displayStudents()">
+        <option value="All">All Departments</option>
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+        <option value="ECE">ECE</option>
+    </select>
+
+    <h2>Student Records</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+                <th>Course</th>
+                <th>Department</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable"></tbody>
+    </table>
+
+    <div class="result">
+        <h2>Enrollment Details</h2>
+        <p id="studentNames"></p>
+        <p id="courseStudents"></p>
+        <p id="totalEnrollment"></p>
+    </div>
+
+    <script src="Experiment5.js"></script>
+
+</body>
+</html>

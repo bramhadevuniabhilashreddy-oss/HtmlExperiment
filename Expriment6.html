@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Food Delivery System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    #restaurant-list {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .card {
+      background-color: white;
+      width: 320px;
+      padding: 18px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      color: #b71c1c;
+      margin: 0 0 10px 0;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Online Food Delivery System</h1>
+  <p>Click the button to view available restaurants.</p>
+  <button onclick="loadRestaurants()">Load Restaurants</button>
+
+  <div id="restaurant-list"></div>
+
+  <script>
+    const restaurants = [
+      { name: "Spice Garden", category: "South Indian", location: "Vijayawada" },
+      { name: "Food Palace", category: "North Indian", location: "Hyderabad" },
+      { name: "Pizza Corner", category: "Fast Food", location: "Coimbatore" },
+      { name: "Tasty Bites", category: "Chinese", location: "Chennai" }
+    ];
+
+    function loadRestaurants() {
+      const container = document.getElementById("restaurant-list");
+      container.innerHTML = "";
+
+      restaurants.forEach(item => {
+        container.innerHTML += `
+          <div class="card">
+            <h3>${item.name}</h3>
+            <p><b>Food Category:</b> ${item.category}</p>
+            <p><b>Location:</b> ${item.location}</p>
+          </div>
+        `;
+      });
+    }
+  </script>
+
+</body>
+</html>
